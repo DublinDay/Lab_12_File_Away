@@ -33,7 +33,7 @@ public class DataSaver {
             for (String rec : ArrList) {
                 out.println(rec);
             }
-            System.out.println("\nData successfully saved to UserData.txt");
+            System.out.println("\nData successfully saved to data.csv");
         } catch (IOException e) {
             e.printStackTrace();
         }
